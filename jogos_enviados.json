@@ -59,7 +59,7 @@
   "v2:gog:drfetusmeanmeatmachine": "USD:1.19",
   "v2:gog:tailsofiron": "USD:2.99",
   "v2:steam:wizardry8": "BRL:2.99",
-  "v2:steam:badlandgameoftheyearedition": "BRL:2.99",
+  "v2:steam:badlandgameoftheyearedition": "BRL:3.59",
   "v2:epic games:dakardesertrally": "USD:5.99",
   "v2:epic games:dakardesertrallyseasonpass": "USD:5.99",
   "v2:gog:wizardry8": "USD:1.49",
@@ -439,5 +439,12 @@
   "v2:steam:soundfall": "BRL:6.22",
   "v2:steam:psychonauts": "BRL:4.99",
   "v2:steam:monsterenergysupercrosstheofficialvideogame4": "BRL:14.95",
-  "v2:steam:sengokujidaishadowoftheshogun": "BRL:17.79"
+  "v2:steam:sengokujidaishadowoftheshogun": "BRL:17.79",
+  "v2:steam:insurgency": "BRL:2.89",
+  "v2:steam:2064readonlymemories": "BRL:3.29",
+  "v2:steam:galacticglitch": "BRL:3.99",
+  "v2:steam:readonlymemoriesneurodiver": "BRL:4.69",
+  "v2:steam:theredlantern": "BRL:4.74",
+  "v2:steam:unboundworldsapart": "BRL:5.69",
+  "v2:steam:momodorareverieunderthemoonlight": "BRL:3.99"
 }
