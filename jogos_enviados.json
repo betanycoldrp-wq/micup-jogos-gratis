@@ -70,7 +70,7 @@
   "v2:steam:motogp20": "BRL:14.92",
   "v2:epic games:hotwheelsunleashed2seasonpassvol1": "USD:5.99",
   "v2:epic games:hotwheelsunleashed2seasonpassvol2": "USD:5.99",
-  "v2:gog:farlonesails": "USD:1.49",
+  "v2:gog:farlonesails": "USD:2.25",
   "v2:gog:biped": "USD:1.49",
   "v2:epic games:rusticfarmlife": "USD:0.74",
   "v2:gog:dropsy": "USD:0.99",
@@ -523,5 +523,12 @@
   "v2:epic games:grayzonewarfare": "USD:25.99",
   "v2:steam:controlultimateedition": "BRL:14.99",
   "v2:steam:megaman11": "BRL:19.35",
-  "v2:gog:jotunvalhallaedition": "USD:2.25"
+  "v2:gog:jotunvalhallaedition": "USD:2.25",
+  "v2:epic games:tearoftimelostmemory": "USD:0.19",
+  "v2:steam:dragonsdogmadarkarisen": "BRL:20.64",
+  "v2:steam:undertale": "BRL:3.99",
+  "v2:gog:torchlightii": "USD:3.99",
+  "v2:gog:wehappyfewdeluxeedition": "USD:15.99",
+  "v2:gog:warhammer40kbundle": "USD:19.99",
+  "v2:steam:residentevil2": "BRL:33.80"
 }
