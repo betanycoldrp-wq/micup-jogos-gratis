@@ -358,7 +358,7 @@
   "v2:gog:steamworldheist": "USD:1.49",
   "v2:steam:blackguards2": "BRL:1.89",
   "v2:steam:deponia": "BRL:1.99",
-  "v2:gog:thiswarofmine": "USD:1.99",
+  "v2:gog:thiswarofmine": "USD:2.99",
   "v2:steam:thedarkeyechainsofsatinav": "BRL:2.49",
   "v2:steam:unstoppablegorg": "BRL:3.29",
   "v2:steam:deponiadoomsday": "BRL:3.69",
@@ -509,5 +509,12 @@
   "v2:epic games:outbound": "USD:17.49",
   "v2:gog:cryptofthenecrodancer": "USD:1.49",
   "v2:gog:toweroftime": "USD:2.49",
-  "v2:gog:sherlockholmestheawakened": "USD:3.99"
+  "v2:gog:sherlockholmestheawakened": "USD:3.99",
+  "v2:steam:toweroftime": "BRL:4.89",
+  "v2:steam:supermeatboy": "BRL:1.99",
+  "v2:gog:sherlockholmeschapterone": "USD:4.49",
+  "v2:steam:thedarknessii": "BRL:4.49",
+  "v2:steam:cryptofthenecrodancer": "BRL:4.69",
+  "v2:steam:littleinferno": "BRL:4.69",
+  "v2:steam:projectwarlock": "BRL:2.50"
 }
