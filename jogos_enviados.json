@@ -329,7 +329,7 @@
   "v2:steam:ultimatefishingsimulator": "BRL:3.59",
   "v2:steam:thenextpenelope": "BRL:2.59",
   "v2:steam:divinityoriginalsinenhancededition": "BRL:7.29",
-  "v2:steam:warhammer40000mechanicus": "BRL:8.89",
+  "v2:steam:warhammer40000mechanicus": "BRL:10.19",
   "v2:steam:detroitbecomehuman": "BRL:19.99",
   "v2:steam:injustice2": "BRL:22.99",
   "v2:steam:hogwartslegacy": "BRL:24.99",
@@ -570,5 +570,12 @@
   "v2:steam:drydrowning": "BRL:3.79",
   "v2:steam:whateverland": "BRL:4.69",
   "v2:steam:cityofbrass": "BRL:5.99",
-  "v2:steam:legrandlegacytaleofthefatebounds": "BRL:5.99"
+  "v2:steam:legrandlegacytaleofthefatebounds": "BRL:5.99",
+  "v2:steam:hitman2silentassassin": "BRL:2.27",
+  "v2:steam:invinciblepresentsatomeve": "BRL:3.29",
+  "v2:epic games:secretdaifugo": "USD:3.74",
+  "v2:steam:beforeyoureyes": "BRL:3.29",
+  "v2:steam:limbo": "BRL:3.64",
+  "v2:steam:inside": "BRL:7.29",
+  "v2:steam:adinfinitum": "BRL:7.99"
 }
