@@ -335,7 +335,7 @@
   "v2:steam:hogwartslegacy": "BRL:24.99",
   "v2:steam:mortalkombat11": "BRL:22.99",
   "v2:steam:thequarry": "BRL:39.95",
-  "v2:steam:theknightwitch": "BRL:7.90",
+  "v2:steam:theknightwitch": "BRL:6.90",
   "v2:steam:theswapper": "BRL:3.74",
   "v2:steam:wolfensteiniithenewcolossus": "BRL:23.25",
   "v2:steam:theknightling": "BRL:15.98",
@@ -624,5 +624,12 @@
   "v2:steam:acesandadventures": "BRL:5.99",
   "v2:steam:planetoflana": "BRL:5.99",
   "v2:steam:wavetale": "BRL:8.89",
-  "v2:steam:fellsealarbitersmark": "BRL:9.99"
+  "v2:steam:fellsealarbitersmark": "BRL:9.99",
+  "v2:epic games:skullandbonesdeluxeedition": "USD:0.00",
+  "v2:epic games:destiny2thefinalshape": "USD:1.99",
+  "v2:steam:graven": "BRL:12.59",
+  "v2:gog:thronebreakerthewitchertales": "USD:3.99",
+  "v2:epic games:bearsinspace": "USD:1.99",
+  "v2:epic games:theinnerworldthelastwindmonk": "USD:1.99",
+  "v2:epic games:deusexmankinddivided": "USD:2.99"
 }
