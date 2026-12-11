@@ -70,7 +70,7 @@
   "v2:steam:motogp20": "BRL:14.92",
   "v2:epic games:hotwheelsunleashed2seasonpassvol1": "USD:5.99",
   "v2:epic games:hotwheelsunleashed2seasonpassvol2": "USD:5.99",
-  "v2:gog:farlonesails": "USD:2.25",
+  "v2:gog:farlonesails": "USD:1.49",
   "v2:gog:biped": "USD:1.49",
   "v2:epic games:rusticfarmlife": "USD:0.74",
   "v2:gog:dropsy": "USD:0.99",
@@ -133,7 +133,7 @@
   "v2:epic games:pawbay": "USD:9.99",
   "v2:epic games:portsolanocitygangsterwar": "USD:2.99",
   "v2:gog:bridgeconstructorthewalkingdead": "USD:0.99",
-  "v2:gog:onde": "USD:1.39",
+  "v2:gog:onde": "USD:0.99",
   "v2:gog:roguelegacy": "USD:1.49",
   "v2:gog:ajugglerstale": "USD:1.79",
   "v2:gog:distrust": "USD:1.29",
@@ -150,7 +150,7 @@
   "v2:gog:chorus": "USD:2.49",
   "v2:gog:oldworld": "USD:3.99",
   "v2:gog:forgottonanne": "USD:2.19",
-  "v2:gog:frostpunk": "USD:4.49",
+  "v2:gog:frostpunk": "USD:2.99",
   "v2:gog:shadowsawakening": "USD:2.99",
   "v2:gog:falloutfranchisebundle": "USD:21.95",
   "v2:epic games:fatalfurycityofthewolveslegendedition": "USD:9.99",
@@ -654,5 +654,10 @@
   "v2:epic games:starwarsoutlawsdeluxeedition": "USD:17.99",
   "v2:epic games:warhammer40000spacemarine21yearanniversaryedition": "USD:22.49",
   "v2:epic games:warhammer40000roguetradervoidfareredition": "USD:24.99",
-  "v2:epic games:humankinddefinitiveedition": "USD:24.99"
+  "v2:epic games:humankinddefinitiveedition": "USD:24.99",
+  "v2:gog:whiteshadows": "USD:0.99",
+  "v2:gog:mordheimcityofthedamned": "USD:1.39",
+  "v2:gog:roguebook": "USD:1.75",
+  "v2:gog:cursedtogolf": "USD:1.99",
+  "v2:gog:planetoflana": "USD:1.99"
 }
