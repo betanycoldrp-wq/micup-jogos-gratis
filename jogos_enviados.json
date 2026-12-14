@@ -647,7 +647,7 @@
   "v2:gog:theflameintheflood": "USD:2.25",
   "v2:epic games:remnantiiultimateedition": "USD:6.99",
   "v2:steam:soulcaliburvi": "BRL:24.25",
-  "v2:steam:bioshock2": "BRL:3.00",
+  "v2:steam:bioshock2": "BRL:2.99",
   "v2:epic games:mindcop": "USD:2.24",
   "v2:epic games:mediterraneainferno": "USD:2.24",
   "v2:epic games:homeworldremasteredcollection": "USD:5.24",
@@ -661,5 +661,12 @@
   "v2:gog:cursedtogolf": "USD:1.99",
   "v2:gog:planetoflana": "USD:1.99",
   "v2:gog:fellsealarbitersmark": "USD:2.99",
-  "v2:gog:systemshockenhancededition": "USD:1.49"
+  "v2:gog:systemshockenhancededition": "USD:1.49",
+  "v2:epic games:bunnyhop": "USD:0.00",
+  "v2:steam:carmechanicsimulator2015": "BRL:2.75",
+  "v2:steam:polybridge": "BRL:2.06",
+  "v2:steam:tower57": "BRL:2.49",
+  "v2:steam:beatcop": "BRL:2.79",
+  "v2:steam:anomaly2": "BRL:3.01",
+  "v2:steam:thiswarofmine": "BRL:5.99"
 }
