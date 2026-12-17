@@ -35,7 +35,7 @@
   "v2:gog:killerisdeadnightmareedition": "USD:1.99",
   "v2:gog:owlboy": "USD:3.99",
   "v2:steam:beholder": "BRL:4.44",
-  "v2:steam:borderlands2": "BRL:14.99",
+  "v2:steam:borderlands2": "BRL:4.49",
   "v2:epic games:hotwheelsunleashed2turbocharged": "USD:5.99",
   "v2:epic games:finalfantasyviirebirth": "USD:7.49",
   "v2:gog:absolver": "USD:2.99",
@@ -286,7 +286,7 @@
   "v2:steam:redfactionarmageddon": "BRL:9.90",
   "v2:steam:nobodywantstodie": "BRL:12.40",
   "v2:steam:deusexmankinddivided": "BRL:18.74",
-  "v2:steam:deusexhumanrevolutiondirectorscut": "BRL:12.52",
+  "v2:steam:deusexhumanrevolutiondirectorscut": "BRL:8.34",
   "v2:steam:titanfall2": "BRL:13.35",
   "v2:epic games:assassinscreedmiragemasterassassinedition": "USD:26.99",
   "v2:steam:commandandconquerremasteredcollection": "BRL:16.35",
@@ -337,7 +337,7 @@
   "v2:steam:thequarry": "BRL:39.95",
   "v2:steam:theknightwitch": "BRL:6.90",
   "v2:steam:theswapper": "BRL:3.74",
-  "v2:steam:wolfensteiniithenewcolossus": "BRL:23.25",
+  "v2:steam:wolfensteiniithenewcolossus": "BRL:19.92",
   "v2:steam:theknightling": "BRL:15.98",
   "v2:steam:princeofpersiathesandsoftime": "BRL:5.99",
   "v2:steam:fear": "BRL:8.99",
@@ -680,5 +680,10 @@
   "v2:steam:spacecom": "BRL:2.87",
   "v2:steam:il2sturmovikbattleofstalingrad": "BRL:20.24",
   "v2:gog:rezrog": "USD:0.99",
-  "v2:steam:hoodiessquadalcoholypse": "BRL:41.17"
+  "v2:steam:hoodiessquadalcoholypse": "BRL:41.17",
+  "v2:epic games:mirrorsedgecatalyst": "USD:0.99",
+  "v2:gog:trioffriendshipandmadness": "USD:1.49",
+  "v2:epic games:deadspace3": "USD:1.99",
+  "v2:gog:divinitydragoncommander": "USD:3.99",
+  "v2:steam:sidmeierscivilizationv": "BRL:4.49"
 }
